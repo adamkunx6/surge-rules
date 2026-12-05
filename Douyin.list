@@ -34,3 +34,11 @@ DOMAIN-SUFFIX,bytev.com
 DOMAIN-SUFFIX,bytev04.com
 DOMAIN-SUFFIX,bytev4.com
 DOMAIN-SUFFIX,vopstatp.com
+
+# 今日头条：图片、静态资源与视频点播
+DOMAIN-SUFFIX,toutiaoimg.com
+DOMAIN-SUFFIX,toutiaoimg.cn
+DOMAIN-SUFFIX,toutiaoimg.net
+DOMAIN-SUFFIX,toutiaocdn.com
+DOMAIN-SUFFIX,toutiaostatic.com
+DOMAIN-SUFFIX,toutiaovod.com
