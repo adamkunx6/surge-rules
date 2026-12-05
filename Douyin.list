@@ -18,3 +18,19 @@ DOMAIN-SUFFIX,idouyinvod.com
 DOMAIN-SUFFIX,douyincdn.com
 DOMAIN-SUFFIX,douyinstatic.com
 DOMAIN-SUFFIX,idouyinstatic.com
+
+# 网页静态资源与直播
+DOMAIN-SUFFIX,douyinfe.com
+DOMAIN-SUFFIX,douyinliving.com
+DOMAIN-SUFFIX,idouyinliving.com
+
+# 字节共享 CDN：仅收录公开规则或资源记录中的相关主机
+DOMAIN,lf3-static.bytednsdoc.com
+DOMAIN,v5-dy-o-abtest.zjcdn.com
+DOMAIN,p1.pstatp.com
+
+# 兼容视频流：字节共享后缀
+DOMAIN-SUFFIX,bytev.com
+DOMAIN-SUFFIX,bytev04.com
+DOMAIN-SUFFIX,bytev4.com
+DOMAIN-SUFFIX,vopstatp.com
