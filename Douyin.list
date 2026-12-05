@@ -10,6 +10,7 @@ DOMAIN,aweme.snssdk.com
 # 图片、头像与封面
 DOMAIN-SUFFIX,douyinpic.com
 DOMAIN-SUFFIX,idouyinpic.com
+DOMAIN-SUFFIX,byteimg.com
 
 # 视频点播与静态资源
 DOMAIN-SUFFIX,douyinvod.com
