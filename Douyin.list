@@ -1,0 +1,44 @@
+# 抖音主站、分享链接与 App 接口
+DOMAIN-SUFFIX,douyin.com
+DOMAIN-SUFFIX,iesdouyin.com
+DOMAIN-SUFFIX,iesdouyin.net
+DOMAIN-SUFFIX,amemv.com
+DOMAIN-SUFFIX,amemv.cn
+DOMAIN-SUFFIX,amemv.net
+DOMAIN,aweme.snssdk.com
+
+# 图片、头像与封面
+DOMAIN-SUFFIX,douyinpic.com
+DOMAIN-SUFFIX,idouyinpic.com
+DOMAIN-SUFFIX,byteimg.com
+
+# 视频点播与静态资源
+DOMAIN-SUFFIX,douyinvod.com
+DOMAIN-SUFFIX,idouyinvod.com
+DOMAIN-SUFFIX,douyincdn.com
+DOMAIN-SUFFIX,douyinstatic.com
+DOMAIN-SUFFIX,idouyinstatic.com
+
+# 网页静态资源与直播
+DOMAIN-SUFFIX,douyinfe.com
+DOMAIN-SUFFIX,douyinliving.com
+DOMAIN-SUFFIX,idouyinliving.com
+
+# 字节共享 CDN：仅收录公开规则或资源记录中的相关主机
+DOMAIN,lf3-static.bytednsdoc.com
+DOMAIN,v5-dy-o-abtest.zjcdn.com
+DOMAIN,p1.pstatp.com
+
+# 兼容视频流：字节共享后缀
+DOMAIN-SUFFIX,bytev.com
+DOMAIN-SUFFIX,bytev04.com
+DOMAIN-SUFFIX,bytev4.com
+DOMAIN-SUFFIX,vopstatp.com
+
+# 今日头条：图片、静态资源与视频点播
+DOMAIN-SUFFIX,toutiaoimg.com
+DOMAIN-SUFFIX,toutiaoimg.cn
+DOMAIN-SUFFIX,toutiaoimg.net
+DOMAIN-SUFFIX,toutiaocdn.com
+DOMAIN-SUFFIX,toutiaostatic.com
+DOMAIN-SUFFIX,toutiaovod.com
