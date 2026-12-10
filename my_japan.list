@@ -10,8 +10,6 @@ DOMAIN-SUFFIX,dlsharing.com
 DOMAIN-SUFFIX,dlsite-library.com
 DOMAIN-SUFFIX,eisys-id.jp
 DOMAIN-SUFFIX,vivion-bcs.com
-# github
-DOMAIN,api.github.com
 # Hulu
 DOMAIN-SUFFIX,hulu.jp
 # Mora
