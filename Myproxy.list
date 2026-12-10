@@ -1,6 +1,13 @@
+# Hgame Website
 DOMAIN-SUFFIX,acggw.com
 DOMAIN-SUFFIX,acggw.me
+# Twitch
 DOMAIN-SUFFIX,blerp.com
+# Google系ads
 DOMAIN-SUFFIX,doubleclick.net
+# Image Hosting
 DOMAIN-SUFFIX,imgpoi.com
 DOMAIN-SUFFIX,kanav.ad
+# V2EX
+DOMAIN-SUFFIX,v2ex.pro
+DOMAIN-SUFFIX,v2core.com
