@@ -28,6 +28,7 @@ DOMAIN-SUFFIX,ladsp.com
 DOMAIN-SUFFIX,geolocation.onetrust.com
 DOMAIN-SUFFIX,static-file.com
 DOMAIN-SUFFIX,octopuspop.com
+DOMAIN-SUFFIX,tag.flvcdn.net
 DOMAIN-SUFFIX,xdrig.com
 # 禁用优化
 DOMAIN,httpdns.bilivideo.com
