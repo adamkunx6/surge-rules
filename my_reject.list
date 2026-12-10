@@ -1,4 +1,4 @@
-DOMAIN,httpdns.bilivideo.com
+# 广告推送
 DOMAIN-SUFFIX,22112211.xyz
 DOMAIN-SUFFIX,ad-stir.com
 DOMAIN-SUFFIX,ads-api.twitter.com
@@ -12,8 +12,6 @@ DOMAIN-SUFFIX,ads-api.tiktok.com
 DOMAIN-SUFFIX,analytics.tiktok.com
 DOMAIN-SUFFIX,analytics-sg.tiktok.com
 DOMAIN-SUFFIX,analytics.us.tiktok.com
-DOMAIN-SUFFIX,beacon.qq.com
-DOMAIN-SUFFIX,bugly.qq.com
 DOMAIN-SUFFIX,bance.jp
 DOMAIN-SUFFIX,casalemedia.com
 DOMAIN-SUFFIX,cloudflareinsights.com
@@ -26,8 +24,12 @@ DOMAIN-SUFFIX,google-analytics.com
 DOMAIN-SUFFIX,google-analytics.bi.owox.com
 DOMAIN-SUFFIX,im-apps.net
 DOMAIN-SUFFIX,jads.co
-DOMAIN-SUFFIX,jddebug.com
 DOMAIN-SUFFIX,ladsp.com
 DOMAIN-SUFFIX,static-file.com
 DOMAIN-SUFFIX,octopuspop.com
 DOMAIN-SUFFIX,xdrig.com
+# 禁用优化
+DOMAIN,httpdns.bilivideo.com
+DOMAIN-SUFFIX,beacon.qq.com
+DOMAIN-SUFFIX,bugly.qq.com
+DOMAIN-SUFFIX,jddebug.com
