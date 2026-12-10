@@ -9,6 +9,7 @@ DOMAIN-SUFFIX,dlsite.jp
 DOMAIN-SUFFIX,dlsite.net
 DOMAIN-SUFFIX,dlsite-library.com
 DOMAIN-SUFFIX,eisys-id.jp
+DOMAIN-SUFFIX,vivion-bcs.com
 # Hulu
 DOMAIN-SUFFIX,hulu.jp
 # Mora
@@ -33,3 +34,5 @@ DOMAIN-SUFFIX,youtubekids.com
 DOMAIN-SUFFIX,yt.be
 DOMAIN-SUFFIX,ytimg.com
 DOMAIN-KEYWORD,youtube
+# Yahoo jp
+DOMAIN-SUFFIX,yahoo.co.jp
