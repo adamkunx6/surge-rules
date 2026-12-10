@@ -1,6 +1,16 @@
+# Alimap
 DOMAIN-SUFFIX,aimap.com
+# 疑似b站相关
 DOMAIN-SUFFIX,checktrustworthiness.com
+# 美团
 DOMAIN-SUFFIX,d.meituan.net
+# JD
 DOMAIN-SUFFIX,speedv6.m.jd.com
+# 携程旅行
 DOMAIN-SUFFIX,trip.com
+# 小红书
+DOMAIN-SUFFIX,xhscdn.com
+DOMAIN-SUFFIX,xiaohongshu.com
+DOMAIN-SUFFIX,fengkongcloud.com
+# 疑似百度云相关
 DOMAIN-KEYWORD,11yun
