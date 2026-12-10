@@ -17,9 +17,7 @@ DOMAIN-SUFFIX,labelgate.com
 DOMAIN-SUFFIX,labelgate.co.jp
 # Niconico
 DOMAIN-SUFFIX,nicovideo.jp
-DOMAIN-SUFFIX,nimg.jp
-DOMAIN-SUFFIX,dmc.nico
-DOMAIN-SUFFIX,nico.ms
+DOMAIN-SUFFIX,niconico.jp
 # YouTube
 DOMAIN,youtubei.googleapis.com
 DOMAIN,yt3.ggpht.com
