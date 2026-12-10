@@ -2,5 +2,6 @@ DOMAIN,livecloud-thumb.akamaized.net
 DOMAIN-SUFFIX,naver.com
 DOMAIN-SUFFIX,navercorp.com
 DOMAIN-SUFFIX,pstatic.net
+DOMAIN-WILDCARD,*naver*.akamaized.net
 DOMAIN-SUFFIX,smartmediarep.com
 USER-AGENT,Naver TV*
