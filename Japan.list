@@ -9,15 +9,17 @@ DOMAIN-SUFFIX,dlsite.jp
 DOMAIN-SUFFIX,dlsite.net
 DOMAIN-SUFFIX,dlsite-library.com
 DOMAIN-SUFFIX,eisys-id.jp
-
 # Hulu
 DOMAIN-SUFFIX,hulu.jp
-
 # Mora
 DOMAIN-SUFFIX,mora.jp
 DOMAIN-SUFFIX,labelgate.com
 DOMAIN-SUFFIX,labelgate.co.jp
-
+# Niconico
+DOMAIN-SUFFIX,nicovideo.jp
+DOMAIN-SUFFIX,nimg.jp
+DOMAIN-SUFFIX,dmc.nico
+DOMAIN-SUFFIX,nico.ms
 # YouTube
 DOMAIN,youtubei.googleapis.com
 DOMAIN,yt3.ggpht.com
