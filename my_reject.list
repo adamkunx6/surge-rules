@@ -1,11 +1,9 @@
 ## ads
-DOMAIN,cm-exchange.toast.com
 DOMAIN-SUFFIX,22112211.xyz
 DOMAIN-SUFFIX,ad-stir.com
 DOMAIN-SUFFIX,ads-pixiv.net
 # microsoft
 DOMAIN-SUFFIX,adnxs.com
-DOMAIN-SUFFIX,archive-digger.com
 # twitter
 DOMAIN-SUFFIX,ads-api.twitter.com
 DOMAIN-SUFFIX,ads-twitter.com
@@ -19,15 +17,13 @@ DOMAIN-SUFFIX,analytics.tiktok.com
 DOMAIN-SUFFIX,analytics-sg.tiktok.com
 DOMAIN-SUFFIX,analytics.us.tiktok.com
 DOMAIN-SUFFIX,api.sprig.com
-DOMAIN-SUFFIX,an.facebook.com
-DOMAIN-SUFFIX,bance.jp
 DOMAIN-SUFFIX,creativecdn.com
 DOMAIN-SUFFIX,casalemedia.com
 DOMAIN-SUFFIX,cloudflareinsights.com
 DOMAIN-SUFFIX,conversionsapigateway.com
-DOMAIN-SUFFIX,doubleclick-cn.net
 DOMAIN-SUFFIX,genieedmp.com
 # google系
+DOMAIN-SUFFIX,doubleclick-cn.net
 DOMAIN-SUFFIX,app-ads-services.com
 DOMAIN-SUFFIX,googie-anaiytics.com
 DOMAIN-SUFFIX,google-analytics-cn.com
@@ -47,8 +43,6 @@ DOMAIN-SUFFIX,api.smartnews-ads.com
 DOMAIN-SUFFIX,cdn.smartnews-ads.com
 DOMAIN-SUFFIX,sst.facebookads-master.com
 ## 禁用优化
-# 腾讯
-DOMAIN-SUFFIX,bugly.qq.com
 # jd
 DOMAIN-SUFFIX,jddebug.com
 ## tv
