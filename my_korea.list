@@ -3,6 +3,7 @@ DOMAIN-SUFFIX,naver.com
 DOMAIN-SUFFIX,navercdn.com
 DOMAIN-SUFFIX,navercorp.com
 DOMAIN-SUFFIX,pstatic.net
-DOMAIN-WILDCARD,*naver*.akamaized.net
 DOMAIN-SUFFIX,smartmediarep.com
+DOMAIN-WILDCARD,*naver*.akamaized.net
 USER-AGENT,Naver TV*
+
