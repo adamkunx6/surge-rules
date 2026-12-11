@@ -4,10 +4,9 @@ DOMAIN,gamer-cds.cdn.hinet.net
 DOMAIN,gamer2-cds.cdn.hinet.net
 DOMAIN-SUFFIX,bahamut.com.tw
 DOMAIN-SUFFIX,gamer.com.tw
+USER-AGENT,Anime*
 # H website
 DOMAIN-SUFFIX,h-ero-game.com
 DOMAIN-SUFFIX,hgamefree.info
 # PTT
 DOMAIN-SUFFIX,pttweb.cc
-# User-Agent
-USER-AGENT,Anime*
