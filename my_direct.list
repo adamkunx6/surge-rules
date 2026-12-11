@@ -10,3 +10,5 @@ DOMAIN-SUFFIX,d.meituan.net
 DOMAIN-SUFFIX,speedv6.m.jd.com
 # 携程旅行
 DOMAIN-SUFFIX,trip.com
+# tv
+DOMAIN-SUFFIX,ndmdhs.com
