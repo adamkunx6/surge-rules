@@ -36,6 +36,7 @@ DOMAIN-SUFFIX,google-analytics-cn.com
 DOMAIN-SUFFIX,google-analytics.com
 DOMAIN-SUFFIX,google-analytics.bi.owox.com
 # other
+DOMAIN-SUFFIX,beacon.tingyun.com
 DOMAIN-SUFFIX,geolocation.onetrust.com
 DOMAIN-SUFFIX,im-apps.net
 DOMAIN-SUFFIX,imrworldwide.com
