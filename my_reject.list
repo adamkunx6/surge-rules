@@ -12,6 +12,7 @@ DOMAIN-SUFFIX,ads-api.tiktok.com
 DOMAIN-SUFFIX,analytics.tiktok.com
 DOMAIN-SUFFIX,analytics-sg.tiktok.com
 DOMAIN-SUFFIX,analytics.us.tiktok.com
+DOMAIN-SUFFIX,api.sprig.com
 DOMAIN-SUFFIX,bance.jp
 DOMAIN-SUFFIX,casalemedia.com
 DOMAIN-SUFFIX,cloudflareinsights.com
@@ -22,16 +23,14 @@ DOMAIN-SUFFIX,googie-anaiytics.com
 DOMAIN-SUFFIX,google-analytics-cn.com
 DOMAIN-SUFFIX,google-analytics.com
 DOMAIN-SUFFIX,google-analytics.bi.owox.com
+DOMAIN-SUFFIX,geolocation.onetrust.com
 DOMAIN-SUFFIX,im-apps.net
 DOMAIN-SUFFIX,imrworldwide.com
 DOMAIN-SUFFIX,jads.co
 DOMAIN-SUFFIX,ladsp.com
-DOMAIN-SUFFIX,geolocation.onetrust.com
-DOMAIN-SUFFIX,api.sprig.com
-DOMAIN-SUFFIX,static-file.com
 DOMAIN-SUFFIX,octopuspop.com
+DOMAIN-SUFFIX,static-file.com
 DOMAIN-SUFFIX,tag.flvcdn.net
-DOMAIN-SUFFIX,xdrig.com
 # 禁用优化
 DOMAIN,httpdns.bilivideo.com
 DOMAIN-SUFFIX,beacon.qq.com
@@ -39,3 +38,4 @@ DOMAIN-SUFFIX,bugly.qq.com
 DOMAIN-SUFFIX,jddebug.com
 # tv
 DOMAIN-SUFFIX,adott.ottcn.com
+DOMAIN-SUFFIX,xdrig.com
