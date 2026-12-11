@@ -35,25 +35,12 @@ DOMAIN-SUFFIX,static-file.com
 DOMAIN-SUFFIX,sst.facebookads-master.com
 DOMAIN-SUFFIX,tag.flvcdn.net
 ## 禁用优化
-DOMAIN,httpdns.cctv.com
-# 美团
-DOMAIN,httpdnsvip.meituan.com
-DOMAIN,httpdnsmultiapi.meituan.com
-# 百度
-DOMAIN,httpsdns.baidu.com
-DOMAIN,httpdns.baidubce.com
 # bilibili
 DOMAIN,httpdns.bilivideo.com
-# 阿里
-DOMAIN,httpdns.alicdn.com
-DOMAIN,httpdns-sc.aliyuncs.com
-DOMAIN,httpdns-api.aliyuncs.com
-DOMAIN-SUFFIX,httpdns.aliyuncs.com
 # 腾讯
 DOMAIN-SUFFIX,beacon.qq.com
 DOMAIN-SUFFIX,bugly.qq.com
 # jd
-DOMAIN,dns.jd.com
 DOMAIN-SUFFIX,jddebug.com
 ## tv
 DOMAIN-SUFFIX,adott.ottcn.com
