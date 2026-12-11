@@ -50,18 +50,11 @@ DOMAIN,httpdns-sc.aliyuncs.com
 DOMAIN,httpdns-api.aliyuncs.com
 DOMAIN-SUFFIX,httpdns.aliyuncs.com
 # 腾讯
-DOMAIN,httpdns.kg.qq.com
 DOMAIN-SUFFIX,beacon.qq.com
 DOMAIN-SUFFIX,bugly.qq.com
 # jd
 DOMAIN,dns.jd.com
 DOMAIN-SUFFIX,jddebug.com
-# wechat
-DOMAIN,dns.wechat.com
-DOMAIN,dns.weixin.qq.com
-DOMAIN,udns.weixin.qq.com
-DOMAIN,aedns.weixin.qq.com
-DOMAIN,dns.weixin.qq.com.cn
 ## tv
 DOMAIN-SUFFIX,adott.ottcn.com
 DOMAIN-SUFFIX,xdrig.com
