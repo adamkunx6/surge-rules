@@ -1,12 +1,4 @@
-# twitch
-DOMAIN-SUFFIX,branch.io
-DOMAIN-SUFFIX,blerp.com
-DOMAIN-SUFFIX,dbdtwitch.com
-DOMAIN-SUFFIX,streamelements.com
-# google系ads
-DOMAIN-SUFFIX,doubleclick.net
 # Image Hosting
-DOMAIN-SUFFIX,imgpoi.com
 DOMAIN-SUFFIX,kanav.ad
 # nodeseek
 DOMAIN-SUFFIX,nodeseek.org
