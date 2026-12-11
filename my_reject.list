@@ -13,6 +13,7 @@ DOMAIN-SUFFIX,analytics.tiktok.com
 DOMAIN-SUFFIX,analytics-sg.tiktok.com
 DOMAIN-SUFFIX,analytics.us.tiktok.com
 DOMAIN-SUFFIX,api.sprig.com
+DOMAIN-SUFFIX,an.facebook.com
 DOMAIN-SUFFIX,bance.jp
 DOMAIN-SUFFIX,casalemedia.com
 DOMAIN-SUFFIX,cloudflareinsights.com
@@ -29,7 +30,9 @@ DOMAIN-SUFFIX,imrworldwide.com
 DOMAIN-SUFFIX,jads.co
 DOMAIN-SUFFIX,ladsp.com
 DOMAIN-SUFFIX,octopuspop.com
+DOMAIN-SUFFIX,pixel.facebook.com
 DOMAIN-SUFFIX,static-file.com
+DOMAIN-SUFFIX,sst.facebookads-master.com
 DOMAIN-SUFFIX,tag.flvcdn.net
 # 禁用优化
 DOMAIN,httpdns.bilivideo.com
