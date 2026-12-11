@@ -37,3 +37,5 @@ DOMAIN,httpdns.bilivideo.com
 DOMAIN-SUFFIX,beacon.qq.com
 DOMAIN-SUFFIX,bugly.qq.com
 DOMAIN-SUFFIX,jddebug.com
+# tv
+DOMAIN-SUFFIX,adott.ottcn.com
