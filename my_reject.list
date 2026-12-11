@@ -41,10 +41,7 @@ DOMAIN-SUFFIX,static-file.com
 DOMAIN-SUFFIX,sst.facebookads-master.com
 DOMAIN-SUFFIX,tag.flvcdn.net
 ## 禁用优化
-# bilibili
-DOMAIN,httpdns.bilivideo.com
 # 腾讯
-DOMAIN-SUFFIX,beacon.qq.com
 DOMAIN-SUFFIX,bugly.qq.com
 # jd
 DOMAIN-SUFFIX,jddebug.com
