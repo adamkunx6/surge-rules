@@ -1,4 +1,4 @@
-# 广告推送
+## 广告推送
 DOMAIN-SUFFIX,22112211.xyz
 DOMAIN-SUFFIX,ad-stir.com
 DOMAIN-SUFFIX,ads-api.twitter.com
@@ -34,11 +34,34 @@ DOMAIN-SUFFIX,pixel.facebook.com
 DOMAIN-SUFFIX,static-file.com
 DOMAIN-SUFFIX,sst.facebookads-master.com
 DOMAIN-SUFFIX,tag.flvcdn.net
-# 禁用优化
+## 禁用优化
+DOMAIN,httpdns.cctv.com
+# 美团
+DOMAIN,httpdnsvip.meituan.com
+DOMAIN,httpdnsmultiapi.meituan.com
+# 百度
+DOMAIN,httpsdns.baidu.com
+DOMAIN,httpdns.baidubce.com
+# bilibili
 DOMAIN,httpdns.bilivideo.com
+# 阿里
+DOMAIN,httpdns.alicdn.com
+DOMAIN,httpdns-sc.aliyuncs.com
+DOMAIN,httpdns-api.aliyuncs.com
+DOMAIN-SUFFIX,httpdns.aliyuncs.com
+# 腾讯
+DOMAIN,httpdns.kg.qq.com
 DOMAIN-SUFFIX,beacon.qq.com
 DOMAIN-SUFFIX,bugly.qq.com
+# jd
+DOMAIN,dns.jd.com
 DOMAIN-SUFFIX,jddebug.com
-# tv
+# wechat
+DOMAIN,dns.wechat.com
+DOMAIN,dns.weixin.qq.com
+DOMAIN,udns.weixin.qq.com
+DOMAIN,aedns.weixin.qq.com
+DOMAIN,dns.weixin.qq.com.cn
+## tv
 DOMAIN-SUFFIX,adott.ottcn.com
 DOMAIN-SUFFIX,xdrig.com
