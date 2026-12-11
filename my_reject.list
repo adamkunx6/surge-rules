@@ -32,8 +32,6 @@ DOMAIN-SUFFIX,google-analytics.bi.owox.com
 # other
 DOMAIN-SUFFIX,beacon.tingyun.com
 DOMAIN-SUFFIX,geolocation.onetrust.com
-DOMAIN-SUFFIX,im-apps.net
-DOMAIN-SUFFIX,imrworldwide.com
 DOMAIN-SUFFIX,jads.co
 DOMAIN-SUFFIX,ladsp.com
 DOMAIN-SUFFIX,nr-data.net
@@ -43,7 +41,5 @@ DOMAIN-SUFFIX,api.smartnews-ads.com
 DOMAIN-SUFFIX,cdn.smartnews-ads.com
 DOMAIN-SUFFIX,sst.facebookads-master.com
 ## 禁用优化
-# jd
-DOMAIN-SUFFIX,jddebug.com
-## tv
+# tv
 DOMAIN-SUFFIX,xdrig.com
