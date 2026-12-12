@@ -39,3 +39,8 @@ DOMAIN-SUFFIX,pixel.facebook.com
 DOMAIN-SUFFIX,api.smartnews-ads.com
 DOMAIN-SUFFIX,cdn.smartnews-ads.com
 DOMAIN-SUFFIX,sst.facebookads-master.com
+DOMAIN-KEYWORD,-launches.appsflyersdk.com
+DOMAIN-KEYWORD,-attr.appsflyersdk.com
+DOMAIN-KEYWORD,-pia.appsflyersdk.com
+DOMAIN-KEYWORD,-skadsdkless.appsflyersdk.com
+DOMAIN-KEYWORD,-adrevenue.appsflyersdk.com
