@@ -1,5 +1,4 @@
 ## ads
-DOMAIN-SUFFIX,22112211.xyz
 DOMAIN-SUFFIX,ad-stir.com
 DOMAIN-SUFFIX,ads-pixiv.net
 # microsoft
@@ -23,7 +22,6 @@ DOMAIN-SUFFIX,genieedmp.com
 # google
 DOMAIN-SUFFIX,doubleclick-cn.net
 DOMAIN-SUFFIX,app-ads-services.com
-DOMAIN-SUFFIX,googie-anaiytics.com
 DOMAIN-SUFFIX,google-analytics-cn.com
 DOMAIN-SUFFIX,google-analytics.com
 DOMAIN-SUFFIX,google-analytics.bi.owox.com
@@ -40,7 +38,6 @@ DOMAIN-SUFFIX,octopuspop.com
 DOMAIN-SUFFIX,pixel.facebook.com
 DOMAIN-SUFFIX,api.smartnews-ads.com
 DOMAIN-SUFFIX,cdn.smartnews-ads.com
-DOMAIN-SUFFIX,sst.facebookads-master.com
 DOMAIN-KEYWORD,-launches.appsflyersdk.com
 DOMAIN-KEYWORD,-attr.appsflyersdk.com
 DOMAIN-KEYWORD,-pia.appsflyersdk.com
