@@ -9,3 +9,4 @@ DOMAIN-SUFFIX,trip.com
 DOMAIN-SUFFIX,aimap.com
 # apple
 DOMAIN,time.apple.com
+DOMAIN-SUFFIX,pool.ntp.org
