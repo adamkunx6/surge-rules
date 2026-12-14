@@ -8,5 +8,6 @@ DOMAIN-SUFFIX,trip.com
 # alimap
 DOMAIN-SUFFIX,aimap.com
 # apple
+DOMAIN,ntp.nasa.gov
 DOMAIN,time.apple.com
 DOMAIN-SUFFIX,pool.ntp.org
