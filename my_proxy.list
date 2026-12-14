@@ -31,4 +31,6 @@ DOMAIN-SUFFIX,blerp.com
 DOMAIN-SUFFIX,branch.io
 DOMAIN-SUFFIX,dbdtwitch.com
 # steam
-DOMAIN-SUFFIX,steampowered.com
+DOMAIN,store.steampowered.com
+DOMAIN,api.steampowered.com
+DOMAIN,help.steampowered.com
