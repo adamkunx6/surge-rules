@@ -48,3 +48,12 @@ DOMAIN-SUFFIX,sora.com
 DOMAIN-SUFFIX,chat.com
 DOMAIN-SUFFIX,ai.com
 DOMAIN-KEYWORD,openai
+# korea
+DOMAIN,livecloud-thumb.akamaized.net
+DOMAIN-SUFFIX,naver.com
+DOMAIN-SUFFIX,navercdn.com
+DOMAIN-SUFFIX,navercorp.com
+DOMAIN-SUFFIX,pstatic.net
+DOMAIN-SUFFIX,smartmediarep.com
+DOMAIN-WILDCARD,*naver*.akamaized.net
+USER-AGENT,Naver TV*
