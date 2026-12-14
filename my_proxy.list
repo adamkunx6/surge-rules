@@ -1,5 +1,4 @@
-# myself
-DOMAIN,api3.branch.io
+## myself
 DOMAIN-SUFFIX,eyny.com
 DOMAIN-SUFFIX,2dfan.com
 DOMAIN-SUFFIX,acggw.me
@@ -8,10 +7,12 @@ DOMAIN-SUFFIX,acggw.club
 DOMAIN-SUFFIX,kanav.ad
 DOMAIN-SUFFIX,kanav.fun
 DOMAIN-SUFFIX,doubleclick.net
-DOMAIN-SUFFIX,blerp.com
-DOMAIN-SUFFIX,dbdtwitch.com
 DOMAIN-SUFFIX,v2core.com
 DOMAIN-SUFFIX,nodeseek.org
+# twitch
+DOMAIN-SUFFIX,blerp.com
+DOMAIN-SUFFIX,branch.io
+DOMAIN-SUFFIX,dbdtwitch.com
 # sukka
 DOMAIN,ip.cn
 DOMAIN-SUFFIX,ip.sb
