@@ -1,3 +1,19 @@
+## sukka
+DOMAIN,ip.cn
+DOMAIN-SUFFIX,ip.sb
+DOMAIN-SUFFIX,ipwho.is
+DOMAIN-SUFFIX,db-ip.com
+DOMAIN-SUFFIX,ipdata.co
+DOMAIN-SUFFIX,ip-api.com
+DOMAIN-SUFFIX,nextdns.io
+DOMAIN-SUFFIX,ipstack.com
+DOMAIN-SUFFIX,ipregistry.co
+DOMAIN,fonts.gstatic.cn
+DOMAIN-SUFFIX,ipgeolocation.io
+DOMAIN,fonts.googleapis.cn
+DOMAIN-SUFFIX,services.googleapis.cn
+DOMAIN-SUFFIX,18comic.org
+DOMAIN-SUFFIX,18comic.vip
 ## myself
 DOMAIN-SUFFIX,eyny.com
 DOMAIN-SUFFIX,2dfan.com
@@ -14,19 +30,5 @@ DOMAIN-SUFFIX,revenuecat.com
 DOMAIN-SUFFIX,blerp.com
 DOMAIN-SUFFIX,branch.io
 DOMAIN-SUFFIX,dbdtwitch.com
-# sukka
-DOMAIN,ip.cn
-DOMAIN-SUFFIX,ip.sb
-DOMAIN-SUFFIX,ipwho.is
-DOMAIN-SUFFIX,db-ip.com
-DOMAIN-SUFFIX,ipdata.co
-DOMAIN-SUFFIX,ip-api.com
-DOMAIN-SUFFIX,nextdns.io
-DOMAIN-SUFFIX,ipstack.com
-DOMAIN-SUFFIX,ipregistry.co
-DOMAIN,fonts.gstatic.cn
-DOMAIN-SUFFIX,ipgeolocation.io
-DOMAIN,fonts.googleapis.cn
-DOMAIN-SUFFIX,services.googleapis.cn
-DOMAIN-SUFFIX,18comic.org
-DOMAIN-SUFFIX,18comic.vip
+# steam
+DOMAIN-SUFFIX,steampowered.com
