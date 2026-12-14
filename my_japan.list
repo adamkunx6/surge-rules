@@ -39,6 +39,7 @@ DOMAIN,github.dev
 DOMAIN,api.github.com
 DOMAIN,alive.github.com
 DOMAIN-SUFFIX,githubcopilot.com
+DOMAIN-SUFFIX,githubusercontent.com
 # openai
 DOMAIN-SUFFIX,chatgpt.com
 DOMAIN-SUFFIX,chatgpt.site
