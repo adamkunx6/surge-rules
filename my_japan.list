@@ -33,12 +33,6 @@ DOMAIN-SUFFIX,amebame.com
 DOMAIN-SUFFIX,abema-tv.com
 DOMAIN-SUFFIX,location-plus.nhk.jp
 DOMAIN-SUFFIX,socdm.com
-# github-sukka
-DOMAIN-SUFFIX,github.com
-DOMAIN-SUFFIX,github.io
-DOMAIN-SUFFIX,github.dev
-DOMAIN-SUFFIX,githubcopilot.com
-DOMAIN-SUFFIX,githubusercontent.com
 # openai
 DOMAIN-SUFFIX,chatgpt.com
 DOMAIN-SUFFIX,chatgpt.site
