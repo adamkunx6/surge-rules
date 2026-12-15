@@ -4,17 +4,10 @@ DOMAIN-SUFFIX,ci-en.jp
 DOMAIN-SUFFIX,dlsite.com
 DOMAIN-SUFFIX,dlsite.jp
 DOMAIN-SUFFIX,dlsite.net
-# dmm
-DOMAIN-SUFFIX,dmm.co.jp
-DOMAIN-SUFFIX,dmm.com
-DOMAIN-SUFFIX,dmm-extension.com
 # Hulu
 DOMAIN-SUFFIX,hulu.jp
 # mora
 DOMAIN-SUFFIX,mora.jp
-# yahoo jp
-DOMAIN-SUFFIX,yimg.jp
-DOMAIN-SUFFIX,yahoo.co.jp
 # openai
 DOMAIN-SUFFIX,chatgpt.com
 DOMAIN-SUFFIX,chatgpt.site
