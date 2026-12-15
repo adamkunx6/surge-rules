@@ -9,5 +9,3 @@ DOMAIN-SUFFIX,trip.com
 DOMAIN-SUFFIX,aimap.com
 # apple
 DOMAIN,time.apple.com
-# other
-DOMAIN-SUFFIX,appsflyersdk.com
