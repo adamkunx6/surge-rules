@@ -15,13 +15,18 @@ DOMAIN-SUFFIX,services.googleapis.cn
 DOMAIN-SUFFIX,18comic.org
 DOMAIN-SUFFIX,18comic.vip
 ## myself
-DOMAIN-SUFFIX,eyny.com
-DOMAIN-SUFFIX,2dfan.com
+# acg港湾
 DOMAIN-SUFFIX,acggw.me
 DOMAIN-SUFFIX,acggw.com
 DOMAIN-SUFFIX,acggw.club
+# 伊莉讨论区
+DOMAIN-SUFFIX,eyny.com
+DOMAIN-SUFFIX,static-file.com
+# other plus
+DOMAIN-SUFFIX,2dfan.com
 DOMAIN-SUFFIX,kanav.ad
 DOMAIN-SUFFIX,kanav.fun
+# other website
 DOMAIN-SUFFIX,doubleclick.net
 DOMAIN-SUFFIX,v2core.com
 DOMAIN-SUFFIX,nodeseek.org
