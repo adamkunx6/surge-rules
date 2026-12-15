@@ -34,12 +34,4 @@ DOMAIN-SUFFIX,dbdtwitch.com
 DOMAIN,store.steampowered.com
 DOMAIN,api.steampowered.com
 DOMAIN,help.steampowered.com
-# korea
-DOMAIN,livecloud-thumb.akamaized.net
-DOMAIN-SUFFIX,naver.com
-DOMAIN-SUFFIX,navercdn.com
-DOMAIN-SUFFIX,navercorp.com
-DOMAIN-SUFFIX,pstatic.net
-DOMAIN-SUFFIX,smartmediarep.com
-DOMAIN-WILDCARD,*naver*.akamaized.net
-USER-AGENT,Naver TV*
+
