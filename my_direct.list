@@ -11,3 +11,5 @@ DOMAIN-SUFFIX,aimap.com
 DOMAIN,ntp.nasa.gov
 DOMAIN,time.apple.com
 DOMAIN-SUFFIX,pool.ntp.org
+# other
+DOMAIN-SUFFIX,appsflyersdk.com
