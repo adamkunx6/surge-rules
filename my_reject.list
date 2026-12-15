@@ -1,34 +1,4 @@
-## ads
-DOMAIN-SUFFIX,ad-stir.com
-DOMAIN-SUFFIX,ads-pixiv.net
-# microsoft
-DOMAIN-SUFFIX,adnxs.com
-# twitter
-DOMAIN-SUFFIX,ads-api.twitter.com
-DOMAIN-SUFFIX,ads-twitter.com
-# tiktok
-DOMAIN-SUFFIX,ads-sg.tiktok.com
-DOMAIN-SUFFIX,ads-api.tiktok.com
-DOMAIN-SUFFIX,analytics.tiktok.com
-DOMAIN-SUFFIX,api.sprig.com
-DOMAIN-SUFFIX,creativecdn.com
-DOMAIN-SUFFIX,casalemedia.com
-DOMAIN-SUFFIX,cloudflareinsights.com
-DOMAIN-SUFFIX,conversionsapigateway.com
-DOMAIN-SUFFIX,genieedmp.com
 # other
-DOMAIN-SUFFIX,amazon-adsystem.com
 DOMAIN-SUFFIX,beacon.tingyun.com
-DOMAIN-SUFFIX,criteo.net
-DOMAIN-SUFFIX,criteo.com
-DOMAIN-SUFFIX,geolocation.onetrust.com
-DOMAIN-SUFFIX,jads.co
-DOMAIN-SUFFIX,ladsp.com
-DOMAIN-SUFFIX,nr-data.net
-DOMAIN-SUFFIX,octopuspop.com
-DOMAIN-SUFFIX,api.smartnews-ads.com
-DOMAIN-SUFFIX,cdn.smartnews-ads.com
-DOMAIN-SUFFIX,imrworldwide.com
-DOMAIN-SUFFIX,datadoghq-browser-agent.com
 # tv
 DOMAIN-SUFFIX,adott.ottcn.com
