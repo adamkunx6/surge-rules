@@ -8,12 +8,3 @@ DOMAIN-SUFFIX,dlsite.net
 DOMAIN-SUFFIX,hulu.jp
 # mora
 DOMAIN-SUFFIX,mora.jp
-# openai
-DOMAIN-SUFFIX,chatgpt.com
-DOMAIN-SUFFIX,chatgpt.site
-DOMAIN-SUFFIX,oaistatic.com
-DOMAIN-SUFFIX,oaiusercontent.com
-DOMAIN-SUFFIX,sora.com
-DOMAIN-SUFFIX,chat.com
-DOMAIN-SUFFIX,ai.com
-DOMAIN-KEYWORD,openai
