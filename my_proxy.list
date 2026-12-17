@@ -15,6 +15,7 @@ DOMAIN-SUFFIX,hgamefree.info
 DOMAIN-SUFFIX,v2core.com
 DOMAIN-SUFFIX,nodeseek.org
 # twitch
+DOMAIN,api.sprig.com
 DOMAIN-SUFFIX,blerp.com
 DOMAIN-SUFFIX,branch.io
 DOMAIN-SUFFIX,dbdtwitch.com
