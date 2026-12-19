@@ -8,8 +8,3 @@ DOMAIN-SUFFIX,dlsite.net
 DOMAIN-SUFFIX,hulu.jp
 # mora
 DOMAIN-SUFFIX,mora.jp
-# AI
-DOMAIN,o33249.ingest.us.sentry.io
-DOMAIN-SUFFIX,crixet.com
-DOMAIN-SUFFIX,oaistatic.com
-DOMAIN-SUFFIX,oaiusercontent.com
