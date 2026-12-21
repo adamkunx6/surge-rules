@@ -1,4 +1,7 @@
 # dlsite
+DOMAIN,chobit.cc
+DOMAIN,datadoghq-browser-agent.com
+DOMAIN,media.vivion-bcs.com
 DOMAIN-SUFFIX,ci-en.net
 DOMAIN-SUFFIX,ci-en.jp
 DOMAIN-SUFFIX,dlsite.com
