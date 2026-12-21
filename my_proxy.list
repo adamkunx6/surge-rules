@@ -25,3 +25,5 @@ DOMAIN-SUFFIX,imrworldwide.com
 # 动画疯cdn
 DOMAIN,bahamut.akamaized.net
 DOMAIN,gum.criteo.com
+# google
+DOMAIN-SUFFIX,doubleclick.net
