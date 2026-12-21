@@ -22,3 +22,5 @@ DOMAIN-SUFFIX,branch.io
 DOMAIN-SUFFIX,dbdtwitch.com
 DOMAIN-SUFFIX,amazon-adsystem.com
 DOMAIN-SUFFIX,imrworldwide.com
+# 动画疯cdn
+DOMAIN,bahamut.akamaized.net
