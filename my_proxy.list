@@ -1,7 +1,3 @@
-# acg港湾
-DOMAIN-SUFFIX,acggw.me
-DOMAIN-SUFFIX,acggw.com
-DOMAIN-SUFFIX,acggw.club
 # 伊莉讨论区
 DOMAIN-SUFFIX,eyny.com
 # other plus
@@ -12,7 +8,6 @@ DOMAIN-SUFFIX,kanav.fun
 DOMAIN-SUFFIX,h-ero-game.com
 DOMAIN-SUFFIX,hgamefree.info
 # other website
-DOMAIN-SUFFIX,revenuecat.com
 DOMAIN-SUFFIX,v2core.com
 DOMAIN-SUFFIX,nodeseek.org
 # twitch
