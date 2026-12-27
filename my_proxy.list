@@ -1,6 +1,8 @@
 # 伊莉讨论区
 DOMAIN-SUFFIX,eyny.com
 DOMAIN-SUFFIX,static-file.com
+#acg港湾
+DOMAIN-SUFFIX,acggw.me
 # other plus
 DOMAIN-SUFFIX,2dfan.com
 DOMAIN-SUFFIX,kanav.ad
