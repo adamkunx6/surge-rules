@@ -10,9 +10,11 @@ DOMAIN-SUFFIX,kanav.fun
 # H website
 DOMAIN-SUFFIX,h-ero-game.com
 DOMAIN-SUFFIX,hgamefree.info
+# nodeseek
+DOMAIN,fog.22112211.xyz
+DOMAIN-SUFFIX,nodeseek.org
 # other website
 DOMAIN-SUFFIX,v2core.com
-DOMAIN-SUFFIX,nodeseek.org
 DOMAIN-SUFFIX,crisp.chat
 DOMAIN-SUFFIX,duyaoss.com
 # twitch
