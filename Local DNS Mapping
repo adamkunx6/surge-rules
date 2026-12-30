@@ -2,7 +2,6 @@
 [Host]
 doh.pub = server:119.29.29.29
 dns.alidns.com = 223.5.5.5, 223.6.6.6
-pkoplink.com = server:https://dns.alidns.com/dns-query
 RULE-SET:https://ruleset.skk.moe/Modules/Rules/sukka_local_dns_mapping/tencent.conf = server:https://doh.pub/dns-query
 RULE-SET:https://ruleset.skk.moe/Modules/Rules/sukka_local_dns_mapping/bytedance.conf = server:https://dns.alidns.com/dns-query
 RULE-SET:https://ruleset.skk.moe/Modules/Rules/sukka_local_dns_mapping/baidu.conf = server:180.76.76.76
