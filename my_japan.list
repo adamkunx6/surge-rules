@@ -10,5 +10,6 @@ DOMAIN-SUFFIX,dlsite.net
 DOMAIN-SUFFIX,mora.jp
 DOMAIN-SUFFIX,rakuten.co.jp
 # naver
+DOMAIN,livecloud-thumb.akamaized.net
 DOMAIN-SUFFIX,naver.com
 DOMAIN-SUFFIX,navercorp.com
