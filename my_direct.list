@@ -13,8 +13,10 @@ DOMAIN-SUFFIX,tingyun.com
 # apple
 DOMAIN,time.apple.com
 DOMAIN,apple-relay.cloudflare.com
+# microsoft
+DOMAIN-SUFFIX,adnxs.com
+DOMAIN-SUFFIX,archive-digger.com
 # unknown
 DOMAIN-SUFFIX,hbttl.cn
 DOMAIN-SUFFIX,sjxydc.com
 DOMAIN-SUFFIX,pkoplink.com
-DOMAIN-SUFFIX,archive-digger.com
