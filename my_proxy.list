@@ -18,6 +18,7 @@ DOMAIN,api.revenuecat.com
 DOMAIN-SUFFIX,v2core.com
 DOMAIN-SUFFIX,crisp.chat
 DOMAIN-SUFFIX,duyaoss.com
+DOMAIN-SUFFIX,navercdn.com
 # twitch
 DOMAIN,api.sprig.com
 DOMAIN-SUFFIX,blerp.com
