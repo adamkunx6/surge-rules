@@ -31,8 +31,11 @@ DOMAIN-SUFFIX,dbdtwitch.com
 DOMAIN-SUFFIX,amazon-adsystem.com
 DOMAIN-SUFFIX,imrworldwide.com
 # bahamut ads
+DOMAIN,ng.virgul.com
 DOMAIN,main.ctolabperfstats.com
+DOMAIN,gateway.unityads.unity3d.com
 DOMAIN,adsensecustomsearchads.com
+DOMAIN-SUFFIX,criteo.com
 DOMAIN-SUFFIX,creativecdn.com
 # 动画疯
 DOMAIN-SUFFIX,bahamut.akamaized.net
