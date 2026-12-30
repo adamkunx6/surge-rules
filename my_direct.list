@@ -16,6 +16,11 @@ DOMAIN,apple-relay.cloudflare.com
 # microsoft
 DOMAIN-SUFFIX,adnxs.com
 DOMAIN-SUFFIX,archive-digger.com
+# goodnotes
+DOMAIN,api.goodnotes.email
+DOMAIN-SUFFIX,goodnotes.com
+DOMAIN-SUFFIX,goodnotescloud.com
+DOMAIN-SUFFIX,goodnotes-devops.com
 # unknown
 DOMAIN-SUFFIX,hbttl.cn
 DOMAIN-SUFFIX,sjxydc.com
