@@ -10,3 +10,4 @@ DOMAIN-SUFFIX,aimap.com
 DOMAIN-SUFFIX,tingyun.com
 # apple
 DOMAIN,time.apple.com
+DOMAIN,apple-relay.cloudflare.com
