@@ -1,4 +1,6 @@
 # 美团
+DOMAIN,ntp.nasa.gov
+DOMAIN-SUFFIX,pool.ntp.org
 DOMAIN-SUFFIX,d.meituan.net
 # JD
 DOMAIN-SUFFIX,jddebug.com
