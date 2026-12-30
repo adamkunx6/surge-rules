@@ -13,6 +13,8 @@ DOMAIN-SUFFIX,hgamefree.info
 # nodeseek
 DOMAIN,fog.22112211.xyz
 DOMAIN-SUFFIX,nodeseek.org
+# v2ex
+DOMAIN-SUFFIX,v2ex.pro
 # other website
 DOMAIN,api.revenuecat.com
 DOMAIN-SUFFIX,v2core.com
