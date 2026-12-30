@@ -11,3 +11,5 @@ DOMAIN-SUFFIX,tingyun.com
 # apple
 DOMAIN,time.apple.com
 DOMAIN,apple-relay.cloudflare.com
+# unknown
+DOMAIN-SUFFIX,hbttl.cn
