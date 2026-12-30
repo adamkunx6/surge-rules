@@ -1,4 +1,3 @@
 #!name=[My] Local DNS Mapping
 [Host]
-RULE-SET:https://ruleset.skk.moe/Modules/Rules/sukka_local_dns_mapping/tencent.conf = server:119.29.29.29
 RULE-SET:https://ruleset.skk.moe/Modules/Rules/sukka_local_dns_mapping/bytedance.conf = server:223.5.5.5, 180.184.1.1
