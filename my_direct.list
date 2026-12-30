@@ -13,7 +13,6 @@ DOMAIN-SUFFIX,tingyun.com
 # apple
 DOMAIN,time.apple.com
 DOMAIN,apple-relay.cloudflare.com
-DOMAIN,sequoia.cdn-apple.com
 # unknown
 DOMAIN-SUFFIX,hbttl.cn
 DOMAIN-SUFFIX,sjxydc.com
