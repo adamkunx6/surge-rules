@@ -9,3 +9,6 @@ DOMAIN-SUFFIX,dlsite.net
 # mora
 DOMAIN-SUFFIX,mora.jp
 DOMAIN-SUFFIX,rakuten.co.jp
+# naver
+DOMAIN-SUFFIX,naver.com
+DOMAIN-SUFFIX,navercorp.com
