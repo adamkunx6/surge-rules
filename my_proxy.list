@@ -4,11 +4,10 @@ DOMAIN-SUFFIX,static-file.com
 DOMAIN-SUFFIX,file-static.com
 # acg港湾
 DOMAIN-SUFFIX,acggw.me
-# other plus
+# H website
 DOMAIN-SUFFIX,2dfan.com
 DOMAIN-SUFFIX,kanav.ad
 DOMAIN-SUFFIX,kanav.fun
-# H website
 DOMAIN-SUFFIX,h-ero-game.com
 DOMAIN-SUFFIX,hgamefree.info
 # nodeseek
@@ -17,11 +16,6 @@ DOMAIN-SUFFIX,nodeseek.org
 # v2ex
 DOMAIN-SUFFIX,v2ex.pro
 DOMAIN-SUFFIX,v2core.com
-# other websites
-DOMAIN-SUFFIX,revenuecat.com
-DOMAIN-SUFFIX,crisp.chat
-DOMAIN-SUFFIX,duyaoss.com
-DOMAIN-SUFFIX,meslapp.com
 # naver
 DOMAIN,livecloud-thumb.akamaized.net
 DOMAIN-SUFFIX,navercdn.com
@@ -47,3 +41,8 @@ DOMAIN-SUFFIX,app-ads-services.com
 DOMAIN,api.ipify.org
 DOMAIN-SUFFIX,ip.sb
 DOMAIN-SUFFIX,ipwho.is
+# other websites
+DOMAIN-SUFFIX,revenuecat.com
+DOMAIN-SUFFIX,crisp.chat
+DOMAIN-SUFFIX,duyaoss.com
+DOMAIN-SUFFIX,meslapp.com
