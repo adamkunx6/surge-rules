@@ -43,3 +43,7 @@ DOMAIN-SUFFIX,creativecdn.com
 DOMAIN-SUFFIX,bahamut.akamaized.net
 # google ads
 DOMAIN-SUFFIX,app-ads-services.com
+# ip test
+DOMAIN,api.ipify.org
+DOMAIN-SUFFIX,ip.sb
+DOMAIN-SUFFIX,ipwho.is
