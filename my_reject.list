@@ -1,5 +1,6 @@
 # tv
 DOMAIN-SUFFIX,adott.ottcn.com
 DOMAIN-SUFFIX,datadoghq-browser-agent.com
+DOMAIN-SUFFIX,ndmdhs.com
 # other
 DOMAIN,static.cloudflareinsights.com
