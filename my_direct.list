@@ -21,3 +21,5 @@ DOMAIN,api.goodnotes.email
 DOMAIN-SUFFIX,goodnotes.com
 DOMAIN-SUFFIX,goodnotescloud.com
 DOMAIN-SUFFIX,goodnotes-devops.com
+# other websites
+DOMAIN-SUFFIX,braze.com
