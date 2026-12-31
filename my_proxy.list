@@ -42,3 +42,5 @@ DOMAIN-SUFFIX,creativecdn.com
 DOMAIN-SUFFIX,bahamut.akamaized.net
 # google
 DOMAIN-SUFFIX,app-ads-services.com
+# unknown
+DOMAIN-SUFFIX,meslapp.com
