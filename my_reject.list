@@ -4,3 +4,5 @@ DOMAIN-SUFFIX,datadoghq-browser-agent.com
 DOMAIN-SUFFIX,ndmdhs.com
 # other
 DOMAIN,static.cloudflareinsights.com
+DOMAIN,stun.chat.bilibili.com
+DOMAIN,stun6.chat.bilibili.com
