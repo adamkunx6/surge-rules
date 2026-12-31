@@ -2,7 +2,7 @@
 DOMAIN-SUFFIX,eyny.com
 DOMAIN-SUFFIX,static-file.com
 DOMAIN-SUFFIX,file-static.com
-#acg港湾
+# acg港湾
 DOMAIN-SUFFIX,acggw.me
 # other plus
 DOMAIN-SUFFIX,2dfan.com
@@ -18,9 +18,10 @@ DOMAIN-SUFFIX,nodeseek.org
 DOMAIN-SUFFIX,v2ex.pro
 DOMAIN-SUFFIX,v2core.com
 # other website
-DOMAIN,api.revenuecat.com
+DOMAIN-SUFFIX,revenuecat.com
 DOMAIN-SUFFIX,crisp.chat
 DOMAIN-SUFFIX,duyaoss.com
+DOMAIN-SUFFIX,meslapp.com
 # naver
 DOMAIN,livecloud-thumb.akamaized.net
 DOMAIN-SUFFIX,navercdn.com
@@ -32,15 +33,13 @@ DOMAIN-SUFFIX,dbdtwitch.com
 DOMAIN-SUFFIX,amazon-adsystem.com
 DOMAIN-SUFFIX,imrworldwide.com
 # bahamut ads
-DOMAIN,ng.virgul.com
-DOMAIN,main.ctolabperfstats.com
-DOMAIN,gateway.unityads.unity3d.com
-DOMAIN,adsensecustomsearchads.com
+DOMAIN-SUFFIX,virgul.com
+DOMAIN-SUFFIX,ctolabperfstats.com
+DOMAIN-SUFFIX,unityads.unity3d.com
+DOMAIN-SUFFIX,adsensecustomsearchads.com
 DOMAIN-SUFFIX,criteo.com
 DOMAIN-SUFFIX,creativecdn.com
 # 动画疯
 DOMAIN-SUFFIX,bahamut.akamaized.net
-# google
+# google ads
 DOMAIN-SUFFIX,app-ads-services.com
-# unknown
-DOMAIN-SUFFIX,meslapp.com
