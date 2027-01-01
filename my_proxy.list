@@ -44,6 +44,7 @@ DOMAIN-SUFFIX,bahamut.akamaized.net
 # google
 DOMAIN,fonts.gstatic.cn
 DOMAIN,fonts.googleapis.cn
+DOMAIN-SUFFIX,doubleclick.net
 DOMAIN-SUFFIX,services.googleapis.cn
 DOMAIN-SUFFIX,app-ads-services.com
 # ip test
