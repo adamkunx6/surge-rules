@@ -50,6 +50,7 @@ DOMAIN-SUFFIX,ip-api.com
 DOMAIN-SUFFIX,nextdns.io
 DOMAIN-SUFFIX,ipstack.com
 DOMAIN-SUFFIX,ipregistry.co
+DOMAIN-SUFFIX,ipgeolocation.io
 # other websites
 DOMAIN-SUFFIX,revenuecat.com
 DOMAIN-SUFFIX,crisp.chat
