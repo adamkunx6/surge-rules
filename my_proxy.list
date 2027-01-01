@@ -20,7 +20,7 @@ DOMAIN-SUFFIX,v2core.com
 DOMAIN,livecloud-thumb.akamaized.net
 DOMAIN-SUFFIX,navercdn.com
 # twitch
-DOMAIN,api.sprig.com
+DOMAIN-SUFFIX,sprig.com
 DOMAIN-SUFFIX,blerp.com
 DOMAIN-SUFFIX,branch.io
 DOMAIN-SUFFIX,dbdtwitch.com
