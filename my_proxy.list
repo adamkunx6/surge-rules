@@ -35,12 +35,21 @@ DOMAIN-SUFFIX,criteo.com
 DOMAIN-SUFFIX,creativecdn.com
 # 动画疯
 DOMAIN-SUFFIX,bahamut.akamaized.net
-# google ads
+# google
+DOMAIN,fonts.gstatic.cn
+DOMAIN,fonts.googleapis.cn
+DOMAIN-SUFFIX,services.googleapis.cn
 DOMAIN-SUFFIX,app-ads-services.com
 # ip test
 DOMAIN,api.ipify.org
 DOMAIN-SUFFIX,ip.sb
 DOMAIN-SUFFIX,ipwho.is
+DOMAIN-SUFFIX,db-ip.com
+DOMAIN-SUFFIX,ipdata.co
+DOMAIN-SUFFIX,ip-api.com
+DOMAIN-SUFFIX,nextdns.io
+DOMAIN-SUFFIX,ipstack.com
+DOMAIN-SUFFIX,ipregistry.co
 # other websites
 DOMAIN-SUFFIX,revenuecat.com
 DOMAIN-SUFFIX,crisp.chat
