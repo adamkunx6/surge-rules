@@ -9,6 +9,8 @@ DOMAIN-SUFFIX,speedv6.m.jd.com
 DOMAIN-SUFFIX,trip.com
 # 抖音
 DOMAIN-SUFFIX,hbttl.cn
+# ali
+DOMAIN,acs.tao.co
 # alimap
 DOMAIN-SUFFIX,aimap.com
 DOMAIN-SUFFIX,tingyun.com
