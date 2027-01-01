@@ -4,10 +4,14 @@ DOMAIN-SUFFIX,static-file.com
 DOMAIN-SUFFIX,file-static.com
 # acg港湾
 DOMAIN-SUFFIX,acggw.me
-# H website
-DOMAIN-SUFFIX,2dfan.com
+# kanav
 DOMAIN-SUFFIX,kanav.ad
 DOMAIN-SUFFIX,kanav.fun
+DOMAIN-SUFFIX,11yun.xyz
+DOMAIN-SUFFIX,11yun.space
+# H website
+DOMAIN-SUFFIX,2dfan.com
+DOMAIN-SUFFIX,tangxin.net
 DOMAIN-SUFFIX,h-ero-game.com
 DOMAIN-SUFFIX,hgamefree.info
 # nodeseek
