@@ -51,10 +51,11 @@ DOMAIN-SUFFIX,nextdns.io
 DOMAIN-SUFFIX,ipstack.com
 DOMAIN-SUFFIX,ipregistry.co
 DOMAIN-SUFFIX,ipgeolocation.io
-# other websites
-DOMAIN-SUFFIX,revenuecat.com
-DOMAIN-SUFFIX,crisp.chat
-DOMAIN-SUFFIX,duyaoss.com
 # mesl
 DOMAIN-SUFFIX,meslapp.com
 DOMAIN-SUFFIX,meslcloud.com
+# other websites
+DOMAIN-SUFFIX,revenuecat.com
+DOMAIN-SUFFIX,cloudflareinsights.com
+DOMAIN-SUFFIX,crisp.chat
+DOMAIN-SUFFIX,duyaoss.com
