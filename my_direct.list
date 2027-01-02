@@ -10,9 +10,9 @@ DOMAIN-SUFFIX,trip.com
 # 抖音
 DOMAIN-SUFFIX,sjxydc.com
 DOMAIN-SUFFIX,hbttl.cn
-# ali
+# 阿里
 DOMAIN,acs.tao.co
-# alimap
+# 高德地图
 DOMAIN-SUFFIX,aimap.com
 DOMAIN-SUFFIX,tingyun.com
 # apple
@@ -28,6 +28,6 @@ DOMAIN,api.goodnotes.email
 DOMAIN-SUFFIX,goodnotes.com
 DOMAIN-SUFFIX,goodnotescloud.com
 DOMAIN-SUFFIX,goodnotes-devops.com
-# other websites
 DOMAIN-SUFFIX,braze.com
+# other websites
 DOMAIN-SUFFIX,em.mesl.cloud
