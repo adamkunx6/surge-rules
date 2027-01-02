@@ -17,12 +17,6 @@ DOMAIN-SUFFIX,aimap.com
 DOMAIN-SUFFIX,tingyun.com
 # apple
 DOMAIN,time.apple.com
-# apple ai
-DOMAIN,cp4.cloudflare.com
-DOMAIN,apple-relay.apple.com
-DOMAIN,gspe1-ssl.ls.apple.com
-DOMAIN,apple-relay.cloudflare.com
-DOMAIN,apple-relay.fastly-edge.com
 # microsoft
 DOMAIN-SUFFIX,adnxs.com
 DOMAIN-SUFFIX,archive-digger.com
