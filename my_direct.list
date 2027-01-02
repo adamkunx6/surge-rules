@@ -17,6 +17,9 @@ DOMAIN-SUFFIX,aimap.com
 DOMAIN-SUFFIX,tingyun.com
 # apple
 DOMAIN,time.apple.com
+# pc
+DOMAIN,download.amd.com
+DOMAIN-SUFFIX,lenovo.com
 # microsoft
 DOMAIN-SUFFIX,adnxs.com
 DOMAIN-SUFFIX,archive-digger.com
