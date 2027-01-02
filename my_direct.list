@@ -7,11 +7,6 @@ DOMAIN-SUFFIX,jddebug.com
 DOMAIN-SUFFIX,speedv6.m.jd.com
 # 携程旅行
 DOMAIN-SUFFIX,trip.com
-# 抖音
-#DOMAIN-SUFFIX,sjxydc.com
-#DOMAIN-SUFFIX,hbttl.cn
-# 阿里
-#DOMAIN,acs.tao.co
 # 高德地图
 DOMAIN-SUFFIX,aimap.com
 DOMAIN-SUFFIX,tingyun.com
