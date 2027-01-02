@@ -1,4 +1,5 @@
 # dlsite
+DOMAIN-SUFFIX,vivion.jp
 DOMAIN-SUFFIX,vivion-bcs.com
 DOMAIN-SUFFIX,ci-en.net
 DOMAIN-SUFFIX,ci-en.jp
@@ -6,6 +7,7 @@ DOMAIN-SUFFIX,dlsite.com
 DOMAIN-SUFFIX,dlsite.jp
 DOMAIN-SUFFIX,dlsite.net
 DOMAIN-SUFFIX,chobit.cc
+DOMAIN-SUFFIX,eisys.co.jp
 # mora
 DOMAIN-SUFFIX,mora.jp
 DOMAIN-SUFFIX,rakuten.co.jp
