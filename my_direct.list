@@ -11,7 +11,7 @@ DOMAIN-SUFFIX,trip.com
 #DOMAIN-SUFFIX,sjxydc.com
 #DOMAIN-SUFFIX,hbttl.cn
 # 阿里
-DOMAIN,acs.tao.co
+#DOMAIN,acs.tao.co
 # 高德地图
 DOMAIN-SUFFIX,aimap.com
 DOMAIN-SUFFIX,tingyun.com
